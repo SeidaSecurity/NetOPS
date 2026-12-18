@@ -1,0 +1,2 @@
+# NetOPS
+NetOPS is a command-line tool created to assist with my studying for the CCNP Exam(ENCOR and ENARSI). When finished it will read a YAML device inventory and parse show outputs into structured data.It utilizes the CML API to list labs and node states, and backs up configurations of nodes over ssh. Additionally, NetOPS will have the ability to batch push changes to devices and inject random faults into configurations for the purpose of practicing troubleshooting.
